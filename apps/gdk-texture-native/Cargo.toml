@@ -1,0 +1,13 @@
+[package]
+name = "gdk-texture-native"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+gdk-formats.workspace = true
+blake3.workspace = true
+
+[lints]
+workspace = true
